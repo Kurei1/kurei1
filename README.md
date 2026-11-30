@@ -103,8 +103,6 @@
     <a href="https://ko-fi.com/kurei1" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/Ko--fi-Support_Me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" />
     </a>
-    <img src="https://img.shields.io/badge/Binance_ID-763038084-F3BA2F?style=for-the-badge&logo=binance&logoColor=black" />
-    <img src="https://img.shields.io/badge/Bybit_ID-416909609-000000?style=for-the-badge&logo=bybit&logoColor=white" />
   </p>
 </div>
 
