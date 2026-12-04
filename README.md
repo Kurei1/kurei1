@@ -40,7 +40,7 @@
       <td width="55%" valign="top" style="border: none;">
         <h2 align="center">👋 About Me</h2>
         <p align="left">
-          Yo! I'm <b>KUREI</b> from <b>Algeria</b> 🇩🇿. I'm a Vibe Coder who enjoys exploring new technologies and turning creative ideas into reality.
+          Yo! I'm <b>KUREI</b> from <b>Algeria</b> 🇩🇿. It might be true that I'm just a Vibe Coder, but I'm a responsible one who tries his best never to ship slop — always exploring new technologies and turning creative ideas into solid, real products.
         </p>
         <p align="left">
           More about me? Sure, I love:<br/><br/>
@@ -59,6 +59,8 @@
           <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" />
           <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
           <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+          <br/>
+          <img src="https://img.shields.io/badge/Pretty_sure_any_language_the_AI_agent_knows-33CCFF?style=flat-square" />
           <br/>
           <b>Frameworks & Web</b><br/>
           <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
@@ -83,11 +85,11 @@
         <h2 align="center">📈 GitHub Stats</h2>
         <p align="center">
           <!-- Swapped to a more stable Stats provider -->
-          <img src="https://github-readme-stats.vercel.app/api?username=Kurei1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF" alt="kurei stats" width="100%" />
+          <img src="https://github-readme-stats-fast.vercel.app/api?username=Kurei1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF" alt="kurei stats" width="100%" />
         </p>
         <p align="center">
           <!-- Swapped to a more stable Language provider -->
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kurei1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF" alt="kurei languages" width="100%" />
+          <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kurei1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BFFF&icon_color=00BFFF" alt="kurei languages" width="100%" />
         </p>
       </td>
     </tr>
