@@ -60,7 +60,7 @@
           <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
           <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
           <br/>
-          <img src="https://img.shields.io/badge/Pretty_sure_any_language_the_AI_agent_knows-33CCFF?style=flat-square" />
+          <img src="https://img.shields.io/badge/Pretty%20sure%20any%20language%20the%20AI%20agent%20knows-1F6FEB?style=flat-square" />
           <br/>
           <b>Frameworks & Web</b><br/>
           <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
